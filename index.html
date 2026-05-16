@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+    <style>
+        .circulo {
+            width: 50px;
+            height: 50px;
+            background-color: gray;
+            border-radius: 50%;
+            display: inline-block;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script>
+        function enviar() {
+            const nome = document.getElementById('nome').value;
+            alert(nome);
+        }
+    </script>
+    <h1>Atividades </h1>
+    <h3>Atividade1</h3>
+    <div id='text'>
+
+        <form name='f' action=''>
+            <label> Nome
+                <input id='nome' type='text'>
+            </label>
+            <button type='button' onclick="enviar()"> Enviar</button>
+        </form>
+    </div>
+    <button id='aparecer' onclick="aparecer()"> Aparecer</button>
+    <button id='desaparecer' onclick="desaparecer()"> Desaparecer </button>
+
+    <h3> Atividade 2</h3>
+    <div id='text1'>
+        <label>Nome: <input placeholder="Pedro" type='text' id='nome2'></label>
+    </div>
+    <button type='button' onclick="mudar()">Mudar</button>
+
+    <div id='text2'>
+        texto 
+    </div>
+
+    <h3> Atividade3</h3>
+    <div id="container-quiz">
+        <h2 id="pergunta">Pergunta</h2>
+        <div id="opcoes-container" class="respostas-container"></div>
+        <p id="resultado"></p>
+    </div>
+
+    <h3> Atividade 4</h3>
+    <div id="text4">
+        <label>Nova Tarefa: <input type="text" id="nova-tarefa" placeholder="Digite a tarefa"></label>
+        <button type="button" onclick="adicionarTarefa()">Adicionar</button>
+    </div>
+    <ul id="lista-tarefas"></ul>
+
+    <h3> Atividade 5</h3>
+    <div id="text5">
+        <label>Temperatura em Celsius: <input type="number" id="celsius" placeholder="Ex: 25"></label>
+        <button type="button" onclick="converterTemperatura()">Converter</button>
+    </div>
+    <div id="resultado-temp">
+        .....
+    </div>
+
+    <h3> Atividade 6</h3>
+    <div id="text6">
+        <div id="luz-vermelha" class="circulo"></div>
+        <div id="luz-amarela" class="circulo"></div>
+        <div id="luz-verde" class="circulo"></div>
+        <br>
+        <button type="button" onclick="mudarSemaforo('vermelho')">Vermelho</button>
+        <button type="button" onclick="mudarSemaforo('amarelo')">Amarelo</button>
+        <button type="button" onclick="mudarSemaforo('verde')">Verde</button>
+    </div>
+
+    <h3> Atividade 7</h3>
+    <div id="text7">
+        <label>Número: <input type="number" id="numero-tabuada" placeholder="Ex: 5"></label>
+        <button type="button" onclick="gerarTabuada()">Gerar Tabuada</button>
+    </div>
+    <div id="resultado-tabuada">
+        
+    </div>
+
+    <script src="exercicio.js"></script>
+</body>
+
+</html>
